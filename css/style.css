@@ -1,0 +1,504 @@
+/* =================================
+   1. CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-principal: #102c46;
+    --cor-secundaria: #087e8b;
+    --cor-destaque: #18b6b0;
+    --cor-fundo: #f3f7fa;
+    --cor-branca: #ffffff;
+    --cor-texto: #263746;
+    --cor-texto-claro: #718096;
+    --cor-borda: #e2eaf0;
+    --sombra: 0 5px 20px rgba(16, 44, 70, 0.08);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+
+/* =================================
+   2. CABEÇALHO
+================================= */
+
+.cabecalho {
+    background-color: var(--cor-branca);
+    min-height: 75px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: var(--sombra);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--cor-principal);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--cor-secundaria);
+}
+
+.navegacao {
+    display: flex;
+    gap: 30px;
+}
+
+.navegacao a {
+    text-decoration: none;
+    color: var(--cor-texto);
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navegacao a:hover {
+    color: var(--cor-secundaria);
+}
+
+.botao-tema {
+    border: none;
+    background-color: var(--cor-fundo);
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+
+/* =================================
+   3. APRESENTAÇÃO
+================================= */
+
+.apresentacao {
+    background: linear-gradient(
+        120deg,
+        #102c46,
+        #087e8b
+    );
+    color: white;
+    padding: 75px 10%;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+}
+
+.texto-apresentacao {
+    max-width: 650px;
+}
+
+.subtitulo {
+    color: #72e3dc;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.texto-apresentacao h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.texto-apresentacao p:last-child {
+    font-size: 17px;
+    color: #e0eeee;
+}
+
+
+/* =================================
+   4. SEÇÃO DE DESTINOS
+================================= */
+
+.secao-destinos {
+    padding: 60px 7%;
+}
+
+.titulo-secao {
+    margin-bottom: 30px;
+}
+
+.titulo-secao h2,
+.secao-favoritos h2 {
+    color: var(--cor-principal);
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.titulo-secao p,
+.secao-favoritos p {
+    color: var(--cor-texto-claro);
+}
+
+
+/* =================================
+   5. FORMULÁRIO DE PESQUISA
+================================= */
+
+.formulario-pesquisa {
+    background-color: var(--cor-branca);
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: var(--sombra);
+    margin-bottom: 25px;
+}
+
+.formulario-pesquisa label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.campo-pesquisa {
+    display: flex;
+    gap: 12px;
+}
+
+.campo-pesquisa input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.campo-pesquisa input:focus {
+    border-color: var(--cor-secundaria);
+}
+
+.campo-pesquisa button {
+    background-color: var(--cor-secundaria);
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.campo-pesquisa button:hover {
+    background-color: var(--cor-principal);
+}
+
+
+/* =================================
+   6. FILTROS E BOTÕES
+================================= */
+
+.filtros {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.filtros label {
+    font-weight: bold;
+}
+
+.filtros select {
+    padding: 11px 15px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    background-color: white;
+    color: var(--cor-texto);
+    cursor: pointer;
+}
+
+#ordenar-populacao,
+#limpar-filtros {
+    padding: 11px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--cor-secundaria);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#ordenar-populacao:hover,
+#limpar-filtros:hover {
+    background-color: var(--cor-principal);
+}
+
+#limpar-filtros {
+    margin-bottom: 15px;
+}
+
+
+/* =================================
+   7. MENSAGENS
+================================= */
+
+#mensagem-status {
+    margin: 20px 0;
+    color: var(--cor-texto-claro);
+}
+
+.mensagem-vazia {
+    color: #425466;
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+}
+
+
+/* =================================
+   8. RESULTADOS DOS PAÍSES
+================================= */
+
+.lista-paises,
+.lista-favoritos {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(250px, 1fr)
+    );
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.cartao-pais {
+    background-color: var(--cor-branca);
+    border-radius: 14px;
+    padding: 20px;
+    overflow: hidden;
+    box-shadow: var(--sombra);
+    transition: transform 0.3s;
+}
+
+.cartao-pais:hover {
+    transform: translateY(-5px);
+}
+
+.cartao-pais img,
+.bandeira-pais {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.conteudo-pais {
+    padding: 5px 0;
+}
+
+.conteudo-pais h3 {
+    color: var(--cor-principal);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.conteudo-pais p {
+    color: #425466;
+    font-size: 14px;
+    margin: 7px 0;
+}
+
+.botao-favorito {
+    margin-top: 12px;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--cor-secundaria);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-favorito:hover {
+    background-color: #06636d;
+}
+
+
+/* =================================
+   9. PAGINAÇÃO
+================================= */
+
+.controles-paginacao {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.controles-paginacao button {
+    background-color: var(--cor-secundaria);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.controles-paginacao button:hover:not(:disabled) {
+    background-color: #06636d;
+}
+
+.controles-paginacao button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+#numero-pagina {
+    color: var(--cor-principal);
+    font-weight: bold;
+}
+
+
+/* =================================
+   10. FAVORITOS
+================================= */
+
+.secao-favoritos {
+    background-color: white;
+    padding: 55px 7%;
+}
+
+
+/* =================================
+   11. RODAPÉ
+================================= */
+
+.rodape {
+    background-color: var(--cor-principal);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.rodape p {
+    font-size: 14px;
+    margin: 5px;
+}
+
+
+/* =================================
+   12. RESPONSIVIDADE
+================================= */
+
+@media (max-width: 768px) {
+
+    .cabecalho {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navegacao {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .apresentacao {
+        padding: 55px 7%;
+    }
+
+    .secao-destinos,
+    .secao-favoritos {
+        padding: 40px 5%;
+    }
+
+    .campo-pesquisa {
+        flex-direction: column;
+    }
+
+    .campo-pesquisa button {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .lista-paises,
+    .lista-favoritos {
+        grid-template-columns: 1fr;
+    }
+
+    .controles-paginacao {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .controles-paginacao button {
+        padding: 9px 12px;
+    }
+
+    .cartao-pais {
+        width: 100%;
+    }
+
+    .formulario-pesquisa {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #pesquisa-pais,
+    #filtro-continente {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+/* =================================
+   MODO ESCURO
+================================= */
+
+body.tema-escuro {
+    background-color: #121212;
+    color: #f5f5f5;
+}
+
+body.tema-escuro header,
+body.tema-escuro footer {
+    background-color: #1e1e1e;
+    color: #ffffff;
+}
+
+body.tema-escuro section {
+    background-color: #181818;
+    color: #f5f5f5;
+}
+
+body.tema-escuro .cartao-pais {
+    background-color: #242424;
+    color: #ffffff;
+    border-color: #444444;
+}
+
+body.tema-escuro input,
+body.tema-escuro select {
+    background-color: #292929;
+    color: #ffffff;
+    border-color: #555555;
+}
+
+body.tema-escuro button {
+    color: #ffffff;
+}

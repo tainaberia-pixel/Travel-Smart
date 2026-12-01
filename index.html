@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TravelSmart - Painel inteligente de viagens">
+    <title>TravelSmart | Painel de Viagens</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho">
+        <a href="#" class="logo">
+            <span>✈</span> TravelSmart
+        </a>
+        <nav class="navegacao">
+            <a href="#inicio">Início</a>
+            <a href="#destinos">Destinos</a>
+            <a href="#favoritos">Favoritos</a>
+        </nav>
+        <button
+            id="botao-tema"
+            class="botao-tema"
+            type="button"
+            aria-label="Alternar tema"
+        >
+            🌙
+        </button>
+    </header>
+    <main>
+        <section id="inicio" class="apresentacao">
+            <div class="texto-apresentacao">
+                <p class="subtitulo">EXPLORE O MUNDO</p>
+                <h1>
+                    Sua próxima aventura
+                    começa aqui.
+                </h1>
+                <p>
+                    Descubra novos destinos, conheça países
+                    e planeje suas próximas viagens.
+                </p>
+            </div>
+        </section>
+        <section id="destinos" class="secao-destinos">
+            <header class="titulo-secao">
+                <h2>Explore destinos</h2>
+                <p>
+                    Pesquise países e descubra informações
+                    sobre cada destino.
+                </p>
+            </header>
+            <form id="formulario-pesquisa" class="formulario-pesquisa">
+                <label for="pesquisa-pais">
+                    Qual país você deseja conhecer?
+                </label>
+                <div class="campo-pesquisa">
+                    <input
+                        type="search"
+                        id="pesquisa-pais"
+                        placeholder="Ex: Brasil, Itália, Japão..."
+                        autocomplete="off"
+                    >
+                    <button type="submit">
+                        Pesquisar
+                    </button>
+                </div>
+            </form>
+            <div class="filtros">
+                <label for="filtro-continente">
+                    Filtrar por continente:
+                </label>
+                <select id="filtro-continente">
+                    <option value="">Todos os continentes</option>
+                    <option value="Africa">África</option>
+                    <option value="Americas">Américas</option>
+                    <option value="Asia">Ásia</option>
+                    <option value="Europe">Europa</option>
+                    <option value="Oceania">Oceania</option>
+                </select>
+                <button type="button" id="ordenar-populacao">
+                    Ordenar por população
+                </button>
+            </div>
+            <button type="button" id="limpar-filtros">
+                Limpar filtros
+            </button>
+            <p id="mensagem-status" role="status" aria-live="polite">
+                Pesquise um país para começar!
+            </p>
+            <section
+                id="lista-paises"
+                class="lista-paises"
+                aria-label="Resultados dos destinos"
+            >
+            </section>
+            <div class="controles-paginacao">
+                <button type="button" id="pagina-anterior">
+                    Anterior
+                </button>
+                <span id="numero-pagina">Página 1</span>
+                <button type="button" id="proxima-pagina">
+                    Próxima
+                </button>
+            </div>
+        </section>
+        <section id="favoritos" class="secao-favoritos">
+            <h2>Meus destinos favoritos</h2>
+            <p>
+                Seus países favoritos aparecerão aqui.
+            </p>
+            <div
+                id="lista-favoritos"
+                class="lista-favoritos"
+                aria-label="Países favoritos"
+            >
+            </div>
+        </section>
+    </main>
+    <footer class="rodape">
+        <p>
+            © 2026 TravelSmart - Painel Inteligente de Viagens
+        </p>
+        <p>
+            Desenvolvido com HTML, CSS e JavaScript.
+        </p>
+    </footer>
+</body>
+</html>
